@@ -45,7 +45,7 @@ def run_with_options(options, release = false)
   end
 end
 
-# rubocop:disable Metrics/BlockLength
+# rubocop:disable-next Metrics/BlockLength
 Mercenary.program(:pkgforge) do |p|
   p.version PkgForge::VERSION
   p.description 'DSL engine for building Arch packages'
@@ -88,4 +88,3 @@ Mercenary.program(:pkgforge) do |p|
     exit 1
   end
 end
-# rubocop:enable Metrics/BlockLength
