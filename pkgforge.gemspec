@@ -4,7 +4,7 @@ require 'pkgforge/version'
 
 Gem::Specification.new do |s|
   s.name        = 'pkgforge'
-  s.version     = PkgForge::VERSION
+  s.version     = ENV.fetch('GEM_VERSION', PkgForge::VERSION).delete_prefix('v')
 
   s.required_ruby_version = '>= 3.0'
 

@@ -1,5 +1,5 @@
 ##
 # Declare version number
 module PkgForge
-  VERSION = '0.29.1'.freeze
+  VERSION = Gem.loaded_specs['pkgforge']&.version&.to_s || '0.0.0.dev'
 end
